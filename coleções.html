@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coleções Nike</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="floating-elements">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+    </div>
+
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo">NIKE</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Produtos</a></li>
+                    <li><a href="#" class="active">Coleções</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="collections-header">
+            <h1 class="collections-title">Coleções</h1>
+            <p class="collections-subtitle">
+                Cada modelo tem características únicas, que ampliam o conforto, a flexibilidade, 
+                o amortecimento e a durabilidade, essenciais para enfrentar os desafios do dia a dia.
+            </p>
+        </div>
+
+        <div class="collections-grid">
+            <div class="collection-card">
+                <div class="collection-image placeholder">
+                    <!-- Substitua o src abaixo pela URL da sua imagem do Air Max -->
+                    <img src="https://imgnike-a.akamaihd.net/768x768/04518951A5.jpg" alt="Air Max Collection" style="display: none;" onload="this.style.display='block'; this.parentElement.innerHTML = this.outerHTML;">
+                    <span>AIR MAX</span>
+                </div>
+                <div class="collection-content">
+                    <h2 class="collection-name">Air Max</h2>
+                    <p class="collection-description">
+                        A revolucionária tecnologia Air Max oferece amortecimento visível e conforto incomparável. 
+                        Desde 1987, esta coleção icônica continua a inovar com designs que combinam performance 
+                        e estilo urbano.
+                    </p>
+                    <div class="collection-features">
+                        <span class="feature-tag">Amortecimento Air</span>
+                        <span class="feature-tag">Conforto Superior</span>
+                        <span class="feature-tag">Design Icônico</span>
+                        <span class="feature-tag">Durabilidade</span>
+                    </div>
+                    <button class="explore-btn" onclick="exploreCollection('air-max')">
+                        Explorar Coleção
+                    </button>
+                </div>
+            </div>
+            <!-- Air Zoom Structure -->
+<div class="collection-card">
+    <div class="collection-image placeholder zoom-structure">
+        <img src="https://imgnike-a.akamaihd.net/768x768/DA8535-003.jpg" alt="Nike Air Zoom Structure" style="display: none;" onload="this.style.display='block'; this.parentElement.innerHTML = this.outerHTML;">
+        <span>AIR ZOOM STRUCTURE</span>
+    </div>
+    <div class="collection-content">
+        <h2 class="collection-name">Air Zoom Structure</h2>
+        <p class="collection-description">
+            Amortecimento com suporte extra, ideal para quem precisa de estabilidade nas passadas.
+        </p>
+        <div class="collection-features">
+            <span class="feature-tag">Estabilidade</span>
+            <span class="feature-tag">Zoom Air</span>
+            <span class="feature-tag">Treinos Diários</span>
+        </div>
+        <button class="explore-btn" onclick="exploreCollection('zoom-structure')">
+            Explorar Coleção
+        </button>
+    </div>
+</div>
+
+<!-- SB Dunk Low -->
+<div class="collection-card">
+    <div class="collection-image placeholder sb-dunk">
+        <img src="https://imgnike-a.akamaihd.net/768x768/CD2563-004.jpg" alt="Nike SB Dunk Low" style="display: none;" onload="this.style.display='block'; this.parentElement.innerHTML = this.outerHTML;">
+        <span>SB DUNK LOW</span>
+    </div>
+    <div class="collection-content">
+        <h2 class="collection-name">SB Dunk Low</h2>
+        <p class="collection-description">
+            O favorito dos skatistas, une estilo ousado e amortecimento responsivo.
+        </p>
+        <div class="collection-features">
+            <span class="feature-tag">Skate</span>
+            <span class="feature-tag">Visual icônico</span>
+            <span class="feature-tag">Estilo Jovem</span>
+        </div>
+        <button class="explore-btn" onclick="exploreCollection('sb-dunk')">
+            Explorar Coleção
+        </button>
+    </div>
+</div>
+
+<!-- Air Max Plus -->
+<div class="collection-card">
+    <div class="collection-image placeholder air-max-plus">
+        <img src="https://imgnike-a.akamaihd.net/768x768/CD1532-100.jpg" alt="Nike Air Max Plus" style="display: none;" onload="this.style.display='block'; this.parentElement.innerHTML = this.outerHTML;">
+        <span>AIR MAX PLUS</span>
+    </div>
+    <div class="collection-content">
+        <h2 class="collection-name">Air Max Plus</h2>
+        <p class="collection-description">
+            Um design marcante com amortecimento Tuned Air e visual agressivo urbano.
+        </p>
+        <div class="collection-features">
+            <span class="feature-tag">Tuned Air</span>
+            <span class="feature-tag">Performance Urbana</span>
+            <span class="feature-tag">Design Marcante</span>
+        </div>
+        <button class="explore-btn" onclick="exploreCollection('air-max-plus')">
+            Explorar Coleção
+        </button>
+    </div>
+</div>
+
+<!-- Free RN 5.0 -->
+<div class="collection-card">
+    <div class="collection-image placeholder free-rn">
+        <img src="https://imgnike-a.akamaihd.net/768x768/CZ1884-001.jpg" alt="Nike Free RN 5.0" style="display: none;" onload="this.style.display='block'; this.parentElement.innerHTML = this.outerHTML;">
+        <span>FREE RN 5.0</span>
+    </div>
+    <div class="collection-content">
+        <h2 class="collection-name">Free RN 5.0</h2>
+        <p class="collection-description">
+            Flexível, leve e ideal para corridas curtas com sensação de pés descalços.
+        </p>
+        <div class="collection-features">
+            <span class="feature-tag">Leveza</span>
+            <span class="feature-tag">Flexibilidade</span>
+            <span class="feature-tag">Naturalidade</span>
+        </div>
+        <button class="explore-btn" onclick="exploreCollection('free-rn')">
+            Explorar Coleção
+        </button>
+    </div>
+</div>
+
+
+            <div class="collection-card">
+                <div class="collection-image placeholder jordan">
+                    <!-- Substitua o src abaixo pela URL da sua imagem do Air Jordan 1 -->
+                    <img src="https://imgnike-a.akamaihd.net/768x768/02732251A10.jpg" alt="Air Jordan 1 Collection" style="display: none;" onload="this.style.display='block'; this.parentElement.innerHTML = this.outerHTML;">
+                    <span>AIR JORDAN 1</span>
+                </div>
+                <div class="collection-content">
+                    <h2 class="collection-name">Air Jordan 1</h2>
+                    <p class="collection-description">
+                        O lendário Air Jordan 1 que mudou o basquete para sempre. Com seu design atemporal 
+                        e construção premium, continua sendo uma referência tanto nas quadras quanto nas ruas.
+                    </p>
+                    <div class="collection-features">
+                        <span class="feature-tag">Legado Esportivo</span>
+                        <span class="feature-tag">Design Clássico</span>
+                        <span class="feature-tag">Versatilidade</span>
+                        <span class="feature-tag">Qualidade Premium</span>
+                    </div>
+                    <button class="explore-btn jordan" onclick="exploreCollection('air-jordan')">
+                        Explorar Coleção
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function exploreCollection(collection) {
+            // Efeito de clique no botão
+            const button = event.target;
+            button.style.transform = 'scale(0.95)';
+            
+            setTimeout(() => {
+                button.style.transform = 'scale(1)';
+                
+                if (collection === 'air-max') {
+                    alert('Explorando a coleção Air Max! Redirecionando...');
+                } else if (collection === 'air-jordan') {
+                    alert('Explorando a coleção Air Jordan 1! Redirecionando...');
+                }
+            }, 150);
+        }
+
+        // Animação de entrada dos cards
+        const cards = document.querySelectorAll('.collection-card');
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        });
+
+        cards.forEach((card) => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(50px)';
+            card.style.transition = 'all 0.6s ease';
+            observer.observe(card);
+        });
+
+        // Efeito parallax suave
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const rate = scrolled * -0.5;
+            
+            document.querySelector('.floating-elements').style.transform = translateY(${rate}px);
+        });
+    </script>
+</body>
+</html>
+
+
